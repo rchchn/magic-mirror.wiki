@@ -13,3 +13,8 @@ This assumes that you've followed the dev environment setup (including optional 
 
 1. in the base directory type `source bin/activate`
 2. to use Idle IDE, type `python idle.py &`
+
+#Dependendices
+Most depnedencies will be given in pip_requirements.txt
+
+Kivy also requires pygame a PIL, which isn't a pip download.  So install those.
