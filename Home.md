@@ -7,3 +7,8 @@ Welcome to the magic-mirror wiki!
 4. install requirements: type `pip install -r pip_requirements.txt`
 
 Good to go! keep the requirements.txt up to date by using `pip freeze > pip_requirements.txt`
+
+#Using the development environment
+This assumes that you've followed the dev environment setup (including optional parts)
+1. in the base directory type `source bin/activate`
+2. to use Idle IDE, type `python idle.py &`
