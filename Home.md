@@ -10,5 +10,6 @@ Good to go! keep the requirements.txt up to date by using `pip freeze > pip_requ
 
 #Using the development environment
 This assumes that you've followed the dev environment setup (including optional parts)
+
 1. in the base directory type `source bin/activate`
 2. to use Idle IDE, type `python idle.py &`
